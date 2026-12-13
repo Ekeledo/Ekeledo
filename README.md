@@ -1,10 +1,10 @@
-# Hi, I'm Dozie Brown 👋
+# Hi, I'm Dozie Brown
 
 **Senior OT Linux Systems Security Engineer** · Atlanta, GA
 
 I secure and automate a global fleet of **7,000+ RHEL enterprise servers** at UPS — patching, vulnerability remediation, hardening and automation at scale. Outside work I run a self-hosted homelab and build web projects on AWS.
 
-- 🔐 Focus: Linux security, hardening, EDR, microsegmentation, automation
+- 🔐 Focus: System Administration, Cybersecurity, hardening, EDR, microsegmentation, automation
 - 🏗️ Led migration of 7,500+ servers from CentOS 7 to Rocky Linux
 - ☸️ Led testnet migration to Harvester/Longhorn (Kubernetes-based HCI)
 - 🎓 M.S. Network & Computer Systems Security — University of Greenwich, London
