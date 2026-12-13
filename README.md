@@ -20,9 +20,9 @@ Self-hosted lab on Proxmox VE for security tooling, automation and home services
 `Proxmox` `LXC` `Docker` `AdGuard Home` `Twingate` `Semaphore` `Grafana` `Home Assistant` `Nginx Proxy Manager` `Apache Tomcat`
 
 ### ⚽ [NextGen FC Website on AWS](https://github.com/Ekeledo/nextgen-fc-website)
-Designed, built and hosted the production website for NextGen FC, a youth soccer academy in metro Atlanta — Route 53 DNS, a custom VPC with an EC2 instance, S3 for static assets, Cloudflare CDN and DDoS protection, and SSL/TLS certificate management.
+Designed, built and hosted the production website for NextGen FC, a youth soccer academy in metro Atlanta — Route 53 DNS, a custom VPC with an EC2 instance, S3 for static assets, Cloudflare CDN, SSL/TLS certificate management, Chef automation, and CloudWatch and billing monitoring.
 
-`AWS EC2` `VPC` `S3` `Route 53` `Cloudflare` `SSL/TLS` `HTML/CSS/JS` · 🌐 [nextgenfootballclub.com](https://nextgenfootballclub.com)
+`AWS EC2` `VPC` `S3` `Route 53` `Chef` `CloudWatch` `AWS Budgets` `Cloudflare` `SSL/TLS` `HTML/CSS/JS` · 🌐 [nextgenfootballclub.com](https://nextgenfootballclub.com)
 
 ---
 
