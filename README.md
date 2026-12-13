@@ -15,9 +15,9 @@ I secure and automate a global fleet of **7,000+ RHEL enterprise servers** at UP
 ## 🚀 Featured Projects
 
 ### 🖥️ [Proxmox Homelab](https://github.com/Ekeledo/proxmox-homelab)
-Self-hosted lab on Proxmox VE for security tooling, automation and home services — DNS filtering, zero-trust remote access, Ansible automation and reverse proxying.
+Self-hosted lab on Proxmox VE for security tooling, automation and home services — DNS filtering, zero-trust remote access, Ansible automation, vulnerability management with Faraday and reverse proxying.
 
-`Proxmox` `LXC` `Docker` `AdGuard Home` `Twingate` `Semaphore` `Grafana` `Home Assistant` `Nginx Proxy Manager` `Apache Tomcat`
+`Proxmox` `LXC` `Docker` `AdGuard Home` `Twingate` `Semaphore` `Grafana` `Home Assistant` `Nginx Proxy Manager` `Apache Tomcat` `Faraday`
 
 ### ⚽ [NextGen FC Website on AWS](https://github.com/Ekeledo/nextgen-fc-website)
 Designed, built and hosted the production website for NextGen FC, a youth soccer academy in metro Atlanta — Route 53 DNS, a custom VPC with an EC2 instance, S3 for static assets, Cloudflare CDN, SSL/TLS certificate management, Chef automation, and CloudWatch and billing monitoring.
